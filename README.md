@@ -33,7 +33,7 @@ AutoRent автопрокат компаниясының негізгі проц
 ## Іске қосу
 
 ```bash
-git clone https://github.com/<username>/autorent.git
+git clone https://github.com/<username>/autorent2
 cd autorent
 python -m venv .venv
 # Windows: .venv\Scripts\activate    Linux/macOS: source .venv/bin/activate
